@@ -17,6 +17,7 @@ PRODUCT_COPY_FILES += \
     vendor/oppo/sdm660-common/proprietary/system_ext/etc/permissions/qti_permissions.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/qti_permissions.xml \
     vendor/oppo/sdm660-common/proprietary/system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml \
     vendor/oppo/sdm660-common/proprietary/system_ext/etc/permissions/telephonyservice.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/telephonyservice.xml \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/camera/ashdr/ncf_pack.ncf:$(TARGET_COPY_OUT_VENDOR)/etc/camera/ashdr/ncf_pack.ncf \
     vendor/oppo/sdm660-common/proprietary/vendor/etc/cne/mwqem.conf:$(TARGET_COPY_OUT_VENDOR)/etc/cne/mwqem.conf \
     vendor/oppo/sdm660-common/proprietary/vendor/etc/cne/profileMwqem.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cne/profileMwqem.xml \
     vendor/oppo/sdm660-common/proprietary/vendor/etc/cne/wqeclient/ATT/ATT_profile1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cne/wqeclient/ATT/ATT_profile1.xml \
@@ -70,6 +71,7 @@ PRODUCT_COPY_FILES += \
     vendor/oppo/sdm660-common/proprietary/vendor/etc/init/vendor.qti.rmt_storage.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.rmt_storage.rc \
     vendor/oppo/sdm660-common/proprietary/vendor/etc/init/vendor.qti.tftp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.tftp.rc \
     vendor/oppo/sdm660-common/proprietary/vendor/etc/msm_irqbalance.conf:$(TARGET_COPY_OUT_VENDOR)/etc/msm_irqbalance.conf \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/permissions/android.hardware.camera.raw.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.raw.xml \
     vendor/oppo/sdm660-common/proprietary/vendor/etc/seccomp_policy/imsrtp.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/imsrtp.policy \
     vendor/oppo/sdm660-common/proprietary/vendor/etc/seccomp_policy/mediacodec.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediacodec.policy \
     vendor/oppo/sdm660-common/proprietary/vendor/etc/sensors/sensor_def_16051.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sensor_def_16051.conf \
@@ -87,6 +89,43 @@ PRODUCT_COPY_FILES += \
     vendor/oppo/sdm660-common/proprietary/vendor/etc/sensors/sensor_def_18323.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sensor_def_18323.conf \
     vendor/oppo/sdm660-common/proprietary/vendor/etc/sensors/sensor_def_qcomdev.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sensor_def_qcomdev.conf \
     vendor/oppo/sdm660-common/proprietary/vendor/etc/thermal-engine.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/GyroOffset_db.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/GyroOffset_db.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/fsync_db.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/fsync_db.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1080p_preview.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1080p_preview.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1080p_preview_0_imx519_bmi.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1080p_preview_0_imx519_bmi.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1080p_preview_0_imx519_lsm.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1080p_preview_0_imx519_lsm.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1080p_video_0.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1080p_video_0.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1080p_video_0_imx519_bmi.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1080p_video_0_imx519_bmi.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1080p_video_0_imx519_lsm.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1080p_video_0_imx519_lsm.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1080p_video_0_s5k2p7sq.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1080p_video_0_s5k2p7sq.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1080p_video_0_s5k2p7sq_sfov.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1080p_video_0_s5k2p7sq_sfov.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1080p_video_0_s5k2p7sq_sfov_bmi.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1080p_video_0_s5k2p7sq_sfov_bmi.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1080p_video_0_s5k2p7sq_sfov_main.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1080p_video_0_s5k2p7sq_sfov_main.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1080p_video_0_sfov.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1080p_video_0_sfov.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1080p_video_0_sfov_lsm.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1080p_video_0_sfov_lsm.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1080p_video_0_sfov_main.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1080p_video_0_sfov_main.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1080p_video_1.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1080p_video_1.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1350p_video_0.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1350p_video_0.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_1350p_video_0_s5k2p7sq.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_1350p_video_0_s5k2p7sq.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_4k_preview.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_4k_preview.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_4k_video_0.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_4k_video_0.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_4k_video_1.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_4k_video_1.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_720p_preview.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_720p_preview.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_720p_preview_0_imx519_bmi.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_720p_preview_0_imx519_bmi.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_720p_preview_0_imx519_lsm.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_720p_preview_0_imx519_lsm.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_720p_video_0.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_720p_video_0.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_720p_video_0_imx519_bmi.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_720p_video_0_imx519_bmi.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_720p_video_0_imx519_lsm.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_720p_video_0_imx519_lsm.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_720p_video_0_s5k2p7sq.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_720p_video_0_s5k2p7sq.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_720p_video_0_s5k2p7sq_sfov.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_720p_video_0_s5k2p7sq_sfov.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_720p_video_0_s5k2p7sq_sfov_bmi.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_720p_video_0_s5k2p7sq_sfov_bmi.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_720p_video_0_s5k2p7sq_sfov_main.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_720p_video_0_s5k2p7sq_sfov_main.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_720p_video_0_sfov.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_720p_video_0_sfov.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_720p_video_0_sfov_lsm.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_720p_video_0_sfov_lsm.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_720p_video_0_sfov_main.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_720p_video_0_sfov_main.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_720p_video_1.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_720p_video_1.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_900p_video_0.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_900p_video_0.config \
+    vendor/oppo/sdm660-common/proprietary/vendor/etc/vstab_configs/vstab_db_900p_video_0_s5k2p7sq.config:$(TARGET_COPY_OUT_VENDOR)/etc/vstab_configs/vstab_db_900p_video_0_s5k2p7sq.config \
     vendor/oppo/sdm660-common/proprietary/vendor/firmware/cpp_firmware_v1_12_0.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/cpp_firmware_v1_12_0.fw \
     vendor/oppo/sdm660-common/proprietary/vendor/firmware/tfa98xx.cnt:$(TARGET_COPY_OUT_VENDOR)/firmware/tfa98xx.cnt \
     vendor/oppo/sdm660-common/proprietary/vendor/firmware/widevine.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/widevine.b00 \
@@ -118,6 +157,7 @@ PRODUCT_PACKAGES += \
     vulkan.adreno \
     libC2D2 \
     libCB \
+    libOmxVenc \
     libOpenCL \
     libQSEEComAPI \
     libVkLayer_q3dtools \
@@ -187,42 +227,31 @@ PRODUCT_PACKAGES += \
     libqcvirt \
     vendor.qti.hardware.mwqemadapter@1.0 \
     btaudio_offload_if \
-    camera.sdm660 \
     vendor.qti.hardware.bluetooth_audio@2.0-impl \
+    libOppoPreviewBokeh \
     libPolarrRender \
+    libSTDualCamPreviewBokeh \
+    libSTdisp \
+    libSensorManagerHAL \
+    libSonyIMX376RmscLibrary \
     libStDualCam \
-    libVDUpScale \
     libadm \
     libadpcmdec \
-    libarc_sensor_adapter \
-    libarcsoft_aiscenedetection \
-    libarcsoft_beautyshot \
-    libarcsoft_blink_detection \
-    libarcsoft_blink_detection_CoupleDis \
-    libarcsoft_detection_base \
     libarcsoft_dualcam_bokeh_api \
     libarcsoft_dualcam_portrait_shot \
-    libarcsoft_dualcam_portraitlighting \
     libarcsoft_dualcam_refocus \
     libarcsoft_dualcam_refocus_left \
     libarcsoft_dualcam_refocus_preview \
     libarcsoft_dualcam_refocus_right \
-    libarcsoft_hdr_couple_api \
     libarcsoft_hdr_denoise_api \
     libarcsoft_high_dynamic_range \
-    libarcsoft_high_dynamic_range_couple \
     libarcsoft_low_light_hdr \
-    libarcsoft_picbest \
-    libarcsoft_relighting_pro_image \
     libarcsoft_smart_denoise \
-    libarcsoft_videostabilizer \
-    libarcvs.dep \
-    libarcvs \
     libbluetooth_audio_session_qti \
     libbluetooth_audio_session_qti_2_1 \
+    libblur_channel \
     libcamera_core_hwi \
     libfastcrc \
-    libfilter \
     libflash_pmic \
     libjpegdhw \
     libjpegdmahw \
@@ -235,24 +264,22 @@ PRODUCT_PACKAGES += \
     libmmcamera2_is \
     libmmcamera2_isp_modules \
     libmmcamera2_mct \
-    libmmcamera2_mct_shimlayer \
     libmmcamera2_pp_buf_mgr \
     libmmcamera2_pproc_modules \
-    libmmcamera2_q3a_core \
     libmmcamera2_sensor_modules \
     libmmcamera2_stats_algorithm \
     libmmcamera2_stats_lib \
-    libmmcamera2_stats_modules \
     libmmcamera_dbg \
+    libmmcamera_dummyalgo \
     libmmcamera_eebinparse \
     libmmcamera_eeprom_util \
     libmmcamera_eztune_module \
     libmmcamera_facedetection_lib \
+    libmmcamera_faceproc \
     libmmcamera_faceproc2 \
     libmmcamera_hdr_gb_lib \
     libmmcamera_imglib \
     libmmcamera_imglib_faceproc_adspstub \
-    libmmcamera_interface \
     libmmcamera_isp_abf48 \
     libmmcamera_isp_aec_bg_stats47 \
     libmmcamera_isp_bf_stats47 \
@@ -306,23 +333,29 @@ PRODUCT_PACKAGES += \
     libmmcamera_sw2d_lib \
     libmmcamera_thread_services \
     libmmcamera_tintless_algo \
+    libmmcamera_tintless_bg_pca_algo \
     libmmjpeg \
-    libmmjpeg_interface \
-    libmmlib2d_interface \
     libmmqjpeg_codec \
     libmmqjpegdma \
+    libmms_gyro_vstab \
+    libmms_gyro_vstab_auth \
+    libmms_hal_vstab \
+    libmms_warper_vstab \
     libmpbase \
     libocam_common \
     liboppo_platform_hwi \
     liboppoalgolib \
     liboppocamalgo_daemon \
     libopposfr \
-    libqomx_core \
     libqomx_jpegdec \
     libqomx_jpegenc \
     libqomx_jpegenc_pipe \
+    libremosaic_daemon \
+    libremosaic_tuning \
+    libremosaiclib \
     libsmwrapper \
     libstface_fd_api \
+    libthread_blur \
     com.qualcomm.qti.dpm.api@1.0 \
     com.qualcomm.qti.imscmservice@1.0 \
     com.qualcomm.qti.imscmservice@2.0 \
@@ -413,12 +446,6 @@ PRODUCT_PACKAGES += \
     libril-qcril-hook-oem \
     librilqmiservices \
     librpmb \
-    libscveCommon \
-    libscveCommon_stub \
-    libscveObjectSegmentation \
-    libscveObjectSegmentation_stub \
-    libscveObjectTracker \
-    libscveObjectTracker_stub \
     libsecureui_svcsock \
     libsettings \
     libssd \
@@ -488,8 +515,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.radio.uim_remote_client@1.1 \
     vendor.qti.hardware.radio.uim_remote_client@1.2 \
     vendor.qti.hardware.radio.uim_remote_server@1.0 \
-    vendor.qti.hardware.scve.objecttracker@1.0 \
-    vendor.qti.hardware.scve.panorama@1.0 \
     vendor.qti.hardware.slmadapter@1.0 \
     vendor.qti.hardware.tui_comm@1.0 \
     vendor.qti.ims.callcapability@1.0 \
@@ -507,8 +532,6 @@ PRODUCT_PACKAGES += \
     libFastRPC_AUE_Forward_skel \
     libFastRPC_UTF_Forward_800h_skel \
     libFastRPC_UTF_Forward_Qtc2_skel \
-    libVDHexagonBlurless_v2_skel \
-    libVDHexagonSuperPhoto_skel \
     libadsp_fd_skel \
     libadsp_hvx_add_constant \
     libadsp_hvx_skel \
@@ -518,9 +541,6 @@ PRODUCT_PACKAGES += \
     libdspCV_skel \
     libfastcvadsp \
     libfastcvadsp_skel \
-    libscveBlobDescriptor_skel \
-    libscveObjectSegmentation_skel \
-    libscveT2T_skel \
     libthread_blur_skel \
     libvpp_svc_skel \
     com.qualcomm.qti.dpm.api@1.0_vendor \
