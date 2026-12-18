@@ -526,23 +526,23 @@ PRODUCT_PACKAGES += \
     vendor.qti.imsrtpservice@3.0-service-Impl \
     vendor.qti.imsrtpservice@3.0_vendor \
     vendor.qti.latency@2.0 \
-    capi_v2_aptX_Classic \
-    capi_v2_aptX_HD \
-    dirac-capiv2 \
-    libFastRPC_AUE_Forward_skel \
-    libFastRPC_UTF_Forward_800h_skel \
-    libFastRPC_UTF_Forward_Qtc2_skel \
-    libadsp_fd_skel \
-    libadsp_hvx_add_constant \
-    libadsp_hvx_skel \
-    libapps_mem_heap \
-    libclock_adjust_skel \
-    libdepthmap_skel \
-    libdspCV_skel \
-    libfastcvadsp \
-    libfastcvadsp_skel \
-    libthread_blur_skel \
-    libvpp_svc_skel \
+    vendor_lib_rfsa_adsp_capi_v2_aptX_Classic_so \
+    vendor_lib_rfsa_adsp_capi_v2_aptX_HD_so \
+    vendor_lib_rfsa_adsp_dirac-capiv2_so \
+    vendor_lib_rfsa_adsp_libFastRPC_AUE_Forward_skel_so \
+    vendor_lib_rfsa_adsp_libFastRPC_UTF_Forward_800h_skel_so \
+    vendor_lib_rfsa_adsp_libFastRPC_UTF_Forward_Qtc2_skel_so \
+    vendor_lib_rfsa_adsp_libadsp_fd_skel_so \
+    vendor_lib_rfsa_adsp_libadsp_hvx_add_constant_so \
+    vendor_lib_rfsa_adsp_libadsp_hvx_skel_so \
+    vendor_lib_rfsa_adsp_libapps_mem_heap_so \
+    vendor_lib_rfsa_adsp_libclock_adjust_skel_so \
+    vendor_lib_rfsa_adsp_libdepthmap_skel_so \
+    vendor_lib_rfsa_adsp_libdspCV_skel_so \
+    vendor_lib_rfsa_adsp_libfastcvadsp_so \
+    vendor_lib_rfsa_adsp_libfastcvadsp_skel_so \
+    vendor_lib_rfsa_adsp_libthread_blur_skel_so \
+    vendor_lib_rfsa_adsp_libvpp_svc_skel_so \
     com.qualcomm.qti.dpm.api@1.0_vendor \
     fm_helium \
     lib-imscamera \
